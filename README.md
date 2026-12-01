@@ -43,7 +43,7 @@
 - 💬 Ask me about **SQL, Python for Data Analysis, EDA, Dashboarding, and Business Analytics**
 - 📫 Reach me at **[mallickchirantan@gmail.com](mailto:mallickchirantan@gmail.com)**
 - ⚡ Fun Fact: **My dashboards are cleaner than your past.**
-- 🌐 Portfolio: **[chirantanmallick.vercel.app](https://chirantanmallick.vercel.app/)**
+- 🌐 Portfolio: **[heychirantan.dpdns.org](https://heychirantan.dpdns.org)**
 
 <div align="center">
 
